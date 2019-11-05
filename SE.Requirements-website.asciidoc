@@ -1,0 +1,55 @@
+Bu veb-site doirasida dasturiy injinering kafedrasi domlalar va talabalarga onlayin tarzda xizmat korsatishi kerak bo’ladi.
+
+Veb-saytni asosiy foydalanuvchilari.
+
+• Domlalar
+• Talabalar
+• Oddiy foydalanuvchi
+
+Veb-saytga qo’yilgan talablar.
+
+Adminstrator.
+
+Talab 1. Adminstrator sifatida domlalar va talabalarni foydalanuvchi sifatida regstratsiya qila olishi kerak.
+
+Talab 2. Adminstrator sifatida domlalar va talabalarni ro’yhhatini yarata olishi kerak.
+
+Talab 3. Adminstrator sifatida domlalar va talabalarni ro’yhhatini ko’ra olishi kerak.
+
+Talab 4. Adminstrator sifatida domlalar va talabalarni ro’yhhatini o’zgartira olishi kerak.
+
+Talab 5. Adminstrator sifatida domlalar va talabalarni ro’yhhatini o’chira olishi kerak.
+
+Domla.
+
+Talab 6. Domla yangiliklari haqida e’lon bera olishi kerak.
+
+Talab 7. Domla yangiliklarini ko’ra bilishi kerak.
+
+Talab 8. Domla yangiliklarni o’zgartira olishi kerak.
+
+Talab 9. Domla yangiliklarini o’chira olishi kerak.
+
+Talab 10. Domla proect haqida e’lon bera olishi kerak.
+
+Talab 11. Domla proectni ko’ra bilishi kerak.
+
+Talab 12. Domla proectni o’zgartira olishi kerak.
+
+Talab 13. Domla proectni o’chira olishi kerak.
+
+Talab 14. Domla maqolalari haqida e’lon bera olishi kerak.
+
+Talab 15. Domla maqolalarni ko’ra bilishi kerak.
+
+Talab 16. Domla maqolalarni o’zgartira olishi kerak.
+
+Talab 17. Domla maqolalarni o’chira olishi kerak.
+
+Talabalar.
+
+Talab 18. Talaba yangiliklarni ko’ra bilishi kerak.
+
+Talab 19. Talaba proectlarni ko’ra bilishi kerak.
+
+Talab 20. Talaba maqolalarni ko’ra bilishi kerak.
